@@ -1,0 +1,10 @@
+import modu as m
+n1=int(input("enter the first number:"))
+n2=int(input("enter the second number:"))
+print("sum=",m.add(n1,n2))
+print("sub=",m.sub(n1,n2))
+print("multi=",m.multi(n1,n2))
+print("divi=",m.div(n1,n2))
+print("mode=",m.mode(n1,n2))
+print("square=",m.sq(n1))
+print("factorial of ",n1,"=",m.fact(n1))
